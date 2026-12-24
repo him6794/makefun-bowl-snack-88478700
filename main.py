@@ -1,7 +1,7 @@
 import os
 
 MESSAGE = (
-    '90 seconds in the microwave: scrambled eggs with crumbled feta, chopped pickles, hot sauce and Greek yogurt over buttered toast — salty, spicy, high-protein, five minutes flat.'
+    '90 seconds in the microwave: scrambled eggs in a bowl with crumbled feta, chopped pickles, hot sauce and Greek yogurt — salty, spicy, high-protein, five minutes flat.'
 )
 
 def main():
